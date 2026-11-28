@@ -25,6 +25,14 @@ Se prepararon pistas con un Dremel y se verificó el aislamiento entre zonas de 
 
 Se identificó una etapa que, alimentada a 5 V, proporciona aproximadamente 26–30 V ajustables para polarizar el SiPM. La resistencia de lectura de 50 Ω convierte la corriente del sensor en tensión. La etapa posterior emplea el AD8012. Las primeras notas planteaban una configuración inversora y la inspección posterior identificó una configuración no inversora. [Ficha técnica del AD8012](referencias.md#documentación-de-componentes).
 
+### Por qué la lectura del SiPM requiere un offset
+
+El AD8012 de la tarjeta se alimenta entre 0 y 5 V. La resistencia de lectura de 50 Ω entrega pulsos pequeños cuya línea base está cerca de 0 V. Como el operacional no es *rail-to-rail*, esa línea base queda fuera de su intervalo de entrada en modo común. Para la alimentación de 5 V, Analog Devices indica un intervalo típico de entrada de 1,2 a 3,8 V. Por eso, con el SiPM conectado directamente, la etapa no puede reproducir esos pulsos con la ganancia lineal prevista, aunque sí amplifique una señal del generador con un nivel continuo adecuado. [Ficha técnica del AD8012, especificaciones con alimentación simple de 5 V](https://www.analog.com/media/en/technical-documentation/data-sheets/AD8012.pdf).
+
+El **offset de lectura** desplaza la línea base del pulso al intervalo útil del AD8012. Su ajuste debe dejar margen tanto en la entrada como en la salida: si la realimentación se referencia a tierra, también se amplifica el nivel continuo y la salida puede saturarse. Este ajuste se aplica a la etapa de lectura; la polarización de 26–30 V del SiPM cumple una función distinta.
+
+Las simulaciones del proyecto en LTspice respaldan este diagnóstico. Se usó el macromodelo `AD8012.cir` de **Analog Devices**, fabricante del operacional. Según los resultados registrados en el cuaderno, sin offset la etapa no amplificó adecuadamente el pulso simulado del SiPM; al desplazar el punto de operación se recuperó la amplificación. En banco, la dependencia con el nivel continuo del generador es coherente con ese resultado. Queda por medir la ganancia para pulsos reales del SiPM en función del offset aplicado. [Esquema del ensayo en LTspice](../simulaciones/amplificador/OffsetSimulationVD.asc) · [Registro de la simulación y sus condiciones](simulacion-y-diseno.md).
+
 | Ensayo | Resultado del cuaderno |
 | --- | --- |
 | Consumo de la tarjeta | A 5 V se registraron 63 mA y 0,319 W. En el barrido de alimentación se observó un máximo cercano a 100 mA alrededor de 3,6 V. |
