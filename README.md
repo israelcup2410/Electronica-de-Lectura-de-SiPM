@@ -11,6 +11,7 @@ Se comprobó la respuesta del SiPM a la iluminación después de la soldadura y 
 | [Informe de laboratorio](docs/informe-de-laboratorio.md) | Montaje, pruebas ópticas, controles, mediciones de la tarjeta y límites de interpretación |
 | [Simulación y diseño](docs/simulacion-y-diseno.md) | Origen del modelo, archivos LTspice, pruebas de offset y diseño de la V1 |
 | [Hoja de ruta](docs/hoja-de-ruta.md) | Hitos en curso, dependencias y evidencia prevista para cerrar cada etapa |
+| [Recursos del laboratorio](recursos/README.md) | Documentos PDF, fotografías, esquemas y archivos originales de simulación |
 | [Referencias](docs/referencias.md) | Artículos, documentación de los componentes y procedencia de los resultados |
 
 Los valores experimentales se transcribieron del cuaderno *InvestigaciónMuografo*. Las condiciones de medida que faltan se indican en el informe.

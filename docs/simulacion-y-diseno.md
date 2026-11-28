@@ -20,7 +20,7 @@ El [ensayo con offset](../simulaciones/amplificador/OffsetSimulationVD.asc) usa 
 
 Abrir el esquema principal dentro de su carpeta y conservar a su lado los pares `.asc` y `.asy` de las celdas activas y pasivas. Para el amplificador, el símbolo `AD8012an.asy` solicita el macromodelo `AD8012.cir` de Analog Devices. Obtenerlo del fabricante y colocarlo junto al esquema. Los archivos del sensor proceden de `SiPM_SpiceSim.zip` y los del amplificador, de `Amplifier_LTspice.7z`. Se conservaron sus parámetros originales. Esta documentación se preparó inspeccionando los esquemas archivados, sin una nueva ejecución de LTspice. [Recursos del AD8012](https://www.analog.com/en/products/ad8012.html).
 
-**Registro y adjuntos originales.** [SiPM Spice Simulation](https://onedrive.live.com/redir.aspx?cid=68A6E274A452DEC1&page=edit&resid=68A6E274A452DEC1!sdc9b4dcbd747415f9dd8118f64318c03&parId=68A6E274A452DEC1!s83942bdfa0b546e7b1162d709004fef1&wd=target%28Simulations.one%7C943a749e-9fec-408f-9b76-ff1b6f43c447%2FSiPM%20Spice%20Simulation%7C5d4a4b9c-9a0f-4466-99e3-0aa2b732c478%2F%29) · [Amplifier Simulation](https://onedrive.live.com/redir.aspx?cid=68A6E274A452DEC1&page=edit&resid=68A6E274A452DEC1!sdc9b4dcbd747415f9dd8118f64318c03&parId=68A6E274A452DEC1!s83942bdfa0b546e7b1162d709004fef1&wd=target%28Simulations.one%7C943a749e-9fec-408f-9b76-ff1b6f43c447%2FAmplifier%20Simulation%7C66190ffc-1ca0-44e6-8495-9785769f57fd%2F%29) · [Offset circuit](https://onedrive.live.com/redir.aspx?cid=68A6E274A452DEC1&page=edit&resid=68A6E274A452DEC1!sdc9b4dcbd747415f9dd8118f64318c03&parId=68A6E274A452DEC1!sf96d18d131ec496a993a1f8a863fe864&wd=target%28Characterising%20Amplification%20Card.one%7Ccbb20c32-7009-41c3-9120-ab1d8bde68e5%2FOffset%20circuit%7Cdf67ebff-8411-4447-8291-54e31850a90c%2F%29)
+[Archivos originales de simulación](../recursos/README.md#simulaciones) · [Modelo de Marano et al. (PDF)](../recursos/documentos/SiPM_SpiceSimulation.pdf) · [Circuito de offset](../recursos/imagenes/offset.png)
 
 ## PCB V1
 
@@ -32,4 +32,4 @@ Se adaptaron valores de resistencias y capacitores de la etapa de CosmicWatch y 
 
 Según la anotación de montaje, mirando de frente los conectores SMA, de izquierda a derecha están la entrada de offset, la señal del SiPM y la salida. El conector de barril alimenta al operacional. Un potenciómetro ajusta el offset y se dejó una posición adicional para ajustar la resistencia de lectura del SiPM.
 
-**Fuente de las figuras y del montaje.** [V1](https://onedrive.live.com/redir.aspx?cid=68A6E274A452DEC1&page=edit&resid=68A6E274A452DEC1!sdc9b4dcbd747415f9dd8118f64318c03&parId=68A6E274A452DEC1!s7859e58e1c0e4b50a0dcce17f814904d&wd=target%28Nuevo%20Amplificador.one%7C8b30401f-75b2-4985-91fe-53a6da42369e%2FV1%7C3fcb1f5f-3cef-bb4c-8771-a4e73238fd50%2F%29)
+[Esquema eléctrico de la V1](figuras/v1-esquema.jpg) · [Trazado de la placa](figuras/v1-pcb.jpg)

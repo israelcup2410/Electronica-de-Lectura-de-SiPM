@@ -1,6 +1,6 @@
 # Hoja de ruta
 
-Actualizada el 27 de noviembre de 2026. El cuaderno identifica cinco frentes: manejo del SiPM, filtrado y amplificación, acople óptico, sincronización de Red Pitaya y adquisición de datos. Los criterios de cierre siguientes son propuestas para registrar el avance. [Plan original en OneNote](https://onedrive.live.com/redir.aspx?cid=68A6E274A452DEC1&page=edit&resid=68A6E274A452DEC1!sdc9b4dcbd747415f9dd8118f64318c03&parId=68A6E274A452DEC1!s7dc2dabc409c4099829a7ca9b223a917&wd=target%28Previo.one%7C47943914-e493-4819-bed4-30912a8b5032%2FHasta%20ahora%7C668a6233-f3ea-2f4e-aec6-abcb89271c8d%2F%29).
+Actualizada el 27 de noviembre de 2026. El cuaderno identifica cinco frentes: manejo del SiPM, filtrado y amplificación, acople óptico, sincronización de Red Pitaya y adquisición de datos. Los criterios de cierre siguientes son propuestas para registrar el avance.
 
 ## Hito inmediato · Caracterizar la V1 con una entrada conocida
 
