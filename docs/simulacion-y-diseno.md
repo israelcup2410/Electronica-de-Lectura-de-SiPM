@@ -8,7 +8,7 @@ El [esquema del sensor](../simulaciones/sensor/SimSiPMFinal.asc) usa 27 V de pol
 
 ## 30 de octubre de 2026 · Simulación de la cadena
 
-Se utilizó el pulso del modelo como entrada de una etapa con el AD8012 de la tarjeta verde. Se tomó la electrónica de CosmicWatch como referencia de diseño. El cuaderno no identifica la revisión exacta empleada. [Publicación de CosmicWatch y material de diseño](referencias.md#diseño-de-lectura-y-bibliografía-del-muógrafo).
+Se utilizó el pulso del modelo como entrada de una etapa con el AD8012 de la tarjeta de polarización y amplificación para ocho canales. Se tomó la electrónica de CosmicWatch como referencia de diseño. El cuaderno no identifica la revisión exacta empleada. [Publicación de CosmicWatch y material de diseño](referencias.md#diseño-de-lectura-y-bibliografía-del-muógrafo).
 
 El [ensayo con offset](../simulaciones/amplificador/OffsetSimulationVD.asc) usa `N=18970` y `Nf=12`. Conviene conservar esa diferencia al comparar sus pulsos con los del esquema del sensor. En los ensayos registrados:
 

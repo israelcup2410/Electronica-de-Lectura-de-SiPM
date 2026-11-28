@@ -4,7 +4,7 @@ Desarrollo experimental de la polarización y lectura de fotomultiplicadores de 
 
 ## Estado al 27 de noviembre de 2026
 
-Se comprobó la respuesta del SiPM a la iluminación después de la soldadura y se caracterizó la tarjeta verde con señales de un generador. Se adaptó a LTspice el modelo publicado por Marano et al. y se diseñó una PCB de amplificación ajustable tomando CosmicWatch como referencia. La validación de la nueva placa, la medida de cuentas oscuras y la adquisición de eventos siguen abiertas.
+Se comprobó la respuesta del SiPM a la iluminación después de la soldadura y se caracterizó la tarjeta de polarización y amplificación para ocho canales con señales de un generador. Se adaptó a LTspice el modelo publicado por Marano et al. y se diseñó una PCB de amplificación ajustable tomando CosmicWatch como referencia. La validación de la nueva placa, la medida de cuentas oscuras y la adquisición de eventos siguen abiertas.
 
 | Documento | Contenido |
 | --- | --- |
