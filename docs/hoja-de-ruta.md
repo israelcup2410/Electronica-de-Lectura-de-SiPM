@@ -14,7 +14,3 @@ En el seguimiento posterior al diseño, Israel reportó una salida sinusoidal co
 | 4. Acoplar sensor y centellador | Planificado | Documentar geometría y acople óptico. Registrar una prueba con configuración y control de fondo conocidos. |
 | 5. Adquirir señales con Red Pitaya | Planificado | Guardar una adquisición de prueba con canal, escala, frecuencia de muestreo y configuración de disparo. |
 | 6. Sincronizar canales o unidades Red Pitaya | Planificado | Inyectar una señal común, registrar coincidencias y medir el desfase temporal antes de interpretar eventos del detector. |
-
-## Cómo actualizar un hito
-
-Añadir la fecha del ensayo, enlazar la traza o el archivo de datos, registrar las condiciones y resumir qué cambió en la interpretación. Cuando exista evidencia suficiente, marcar el hito como completado y enlazar el informe correspondiente.
